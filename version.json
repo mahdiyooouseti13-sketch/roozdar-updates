@@ -1,8 +1,8 @@
 {
-  "version": "3.1.1",
+  "version": "4.0.0-b11",
   "title": ".نسخه جدید روزدار منتشر شد",
-  "notes": [ "توجه: برای استفاده از نسخه جدی می بایست از اطلاعات خودتان در اپلیکشن فعلی فایل بکاپ را دانلود کنید و نرم افزار فعلی را حذف و سپس نرم افزار جدید را نصب کندد"
+  "notes": [ ""
   ],
-  "downloadUrl": "https://github.com/mahdiyooouseti13-sketch/roozdar-updates/releases/download/V3.1.1/app-release.apk",
+  "downloadUrl": "https://github.com/mahdiyooouseti13-sketch/roozdar-updates/releases/download/android-v4.0.0-b11/app-release.apk",
   "force": false
 }
